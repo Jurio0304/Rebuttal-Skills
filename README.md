@@ -5,7 +5,7 @@
 
 <p align="center"><strong>I built this skill for planning experiments, drafting author responses, and rehearsing with simulated reviewers, drawing on my own rebuttals and 330 ICLR submissions whose scores rose during discussion.</strong></p>
 
-<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#installation">Installation</a> · <a href="#basic-usage">Basic usage</a> · <a href="examples/sorting/README.md">Worked example</a></p>
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="#installation">Installation</a> · <a href="#updates">Updates</a> · <a href="#basic-usage">Basic usage</a> · <a href="examples/sorting/README.md">Worked example</a></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-28613c" alt="MIT License"></a>
 <a href="skills/rebuttal/SKILL.md"><img src="https://img.shields.io/badge/Codex-Skill-245b78" alt="Codex Skill"></a>
@@ -92,6 +92,20 @@ Give a local coding assistant the repository URL or checkout path, the path to y
 
 Paste the skill entry point and the guide for your current stage into a chat, then supply the paper excerpts, review, or draft you want it to work on. For an independent rehearsal in a client without subagents, use one fresh chat per reviewer and give each chat only that reviewer’s packet. [Skill entry point](skills/rebuttal/SKILL.md) · [Stage guides](skills/rebuttal/references/stages) · [Reviewer brief](skills/rebuttal/assets/reviewer-brief.md)
 
+## Updates
+
+[Latest stable release](https://github.com/Jurio0304/Rebuttal-Skills/releases/latest) · [Changelog](skills/rebuttal/CHANGELOG.md) · [Upgrade guide](skills/rebuttal/references/updates.md)
+
+**Already installed?** Paste this into your assistant in the workspace where you use the skill. Older installations need this first upgrade to receive in-session reminders.
+
+> Check my installed `rebuttal` against the latest stable release of https://github.com/Jurio0304/Rebuttal-Skills. Follow the repository’s upgrade guide to update it if a newer release is available. Preserve my local edits and links, flag any conflicts before replacing files, and summarize what changed.
+
+**Get notified on GitHub.** On the [repository page](https://github.com/Jurio0304/Rebuttal-Skills), choose **Watch → Custom → Releases**. This works even if you have an older copy or rarely use the skill.
+
+**Get a reminder while you work.** From v1.0.0, the assistant checks GitHub when you use the skill, at most once every seven days, and mentions each newer release once. This requires Python 3 and permission to run commands and access GitHub. It sends no paper or workspace content. Offline work continues quietly. Updates require your request.
+
+Set `PAPER_SKILLS_NO_UPDATE_CHECK=1` to turn off automatic checks. For an immediate check without installing, run `python3 -B scripts/check_update.py --check` from the installed `rebuttal` directory.
+
 ## Basic usage
 
 - **Understand a review.** “Read the submitted paper and these reviews. Keep each reviewer’s question numbers. For each question, show me what I can answer from the paper today and what I still need to find out.”
@@ -109,6 +123,8 @@ I studied **330 ICLR 2027 submissions** whose total reviewer score rose by at le
 The venue guides cover ICML 2026, NeurIPS 2026, ICLR 2027, and AAAI-27. Each points to that cycle’s official guidance, so you can check details such as who can see a reply or when you can upload a revision. Corrections to a venue guide and original worked examples are welcome. [Venue guides](skills/rebuttal/references/venues) · [Source register](SOURCES.md) · [Contributing](CONTRIBUTING.md)
 
 ## Changelog
+
+[Stable releases from v1.0.0 onward](skills/rebuttal/CHANGELOG.md)
 
 - **2026-11-25** — Initial local version with the eight stage guides, four venue guides, the ICLR discussion study, and a worked three-reviewer example.
 

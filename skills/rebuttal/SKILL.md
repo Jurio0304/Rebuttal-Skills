@@ -1,11 +1,17 @@
 ---
 name: rebuttal
-description: Help authors plan and write evidence-based conference rebuttals, run independent simulated reviewer discussions, answer real follow-ups, summarize for the area chair, and carry agreed changes into the paper. Use for a full cycle or a single requested stage.
+description: Help authors plan and write evidence-based conference rebuttals, run independent simulated reviewer discussions, answer real follow-ups, summarize for the area chair, and carry agreed changes into the paper. Use for a full cycle or a single requested stage. Also use for version checks and upgrades of Rebuttal-Skills.
 ---
 
 # Rebuttal
 
 Start with the deliverable the author wants today. Match the language of the conversation for analysis and the requested language for the reply. With a paper and reviews, first identify the claims that matter to the decision. With a result, a draft or a new comment, enter at that stage and bring in only the earlier context needed for accuracy.
+
+## Skill updates
+
+For an explicit version check or upgrade of `rebuttal`, follow the [update guide](references/updates.md). A check alone never installs anything.
+
+On ordinary use, the lead assistant runs `python3 -B scripts/check_update.py` from this skill's directory when local execution, network access and a separate note are allowed. Skip this check in subagents, offline sessions and output-only tasks. The script handles the seven-day interval. If it reports an update, add one line outside the author's text with both versions, the release link and an invitation to reply “Update rebuttal” in the user's language. Skip failures silently and continue the task without requesting extra access for reminders.
 
 ## Choose a stage
 
